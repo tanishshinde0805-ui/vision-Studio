@@ -31,6 +31,16 @@
 
 ---
 
+## Tech Stack
+
+- **Frontend:** React 18, TypeScript, Vite, Radix UI, TanStack Query, TanStack Table, Apache ECharts, Framer Motion
+- **Backend:** Python, FastAPI, Uvicorn, Pydantic, SQLAlchemy, SQLite, HTTPX, REST APIs
+- **Machine Learning:** YOLO11, Ultralytics, ONNX, ONNX Runtime, NumPy, OpenCV, Pillow, SciPy
+- **Data & Training:** TrashCan 1.0, DeepPlastic, leakage-free grouped data partitioning, model training and evaluation
+- **Testing & Tooling:** pytest, Vitest, React Testing Library, ESLint, Docker
+
+---
+
 ## Architectural Topology
 
 ```mermaid
